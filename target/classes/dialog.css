@@ -1,3 +1,17 @@
-.combo-box > .list-cell { -fx-text-fill: white; -fx-background-color: transparent; }
-.combo-box-popup .list-cell { -fx-text-fill: black; -fx-background-color: white; }
-.combo-box-popup .list-cell:filled:hover, .combo-box-popup .list-cell:filled:selected { -fx-background-color: #7047ff; -fx-text-fill: white; }
+/* Keep dialog text readable against the application's dark theme. */
+
+.combo-box > .list-cell {
+    -fx-text-fill: white;
+    -fx-background-color: transparent;
+}
+
+.combo-box-popup .list-cell {
+    -fx-text-fill: black;
+    -fx-background-color: white;
+}
+
+.combo-box-popup .list-cell:filled:hover,
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #7047ff;
+    -fx-text-fill: white;
+}
